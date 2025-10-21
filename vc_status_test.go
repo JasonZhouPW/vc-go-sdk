@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	vc "github.com/ont-id/verifiable-credential-go-sdk"
+	vc "github.com/ont-id/vc-go-sdk"
 	"github.com/ontio/ontology-crypto/keypair"
 	ontsdk "github.com/ontio/ontology-go-sdk"
 	"github.com/ontio/ontology-go-sdk/utils"
@@ -116,7 +116,7 @@ func CreateCredential(pri keypair.PrivateKey, pub keypair.PublicKey) (*vc.Verifi
 	return vc.CreateVC(packVc, proof)
 }
 
-//./ontology --testmode --testmode-gen-block-time 10
+// ./ontology --testmode --testmode-gen-block-time 10
 func TestVcStatusSdk_GetPublicKeyFromDID(t *testing.T) {
 	issuer, err := testWallet.NewDefaultSettingIdentity(testPasswd)
 	assert.Nil(t, err)
@@ -131,6 +131,7 @@ func TestVcStatusSdk_GetPublicKeyFromDID(t *testing.T) {
 	t.Logf("publicKey:%v", publicKey)
 }
 
+// NOTE WHEN YOU RUN IN TEST MODE, REMOVE YOUR Chain/testmode folder in your local ontology node first.
 func TestVcStatusSdk_Register_RevokeVCOnChain(t *testing.T) {
 	issuer, err := testWallet.NewDefaultSettingIdentity(testPasswd)
 	assert.Nil(t, err)
@@ -149,12 +150,12 @@ func TestVcStatusSdk_Register_RevokeVCOnChain(t *testing.T) {
 	registerHash, err := testVcStatusSdk.RegisterVCOnChain(testContractAddr.ToHexString(), "", issuer.ID, holder.ID, testGasPrice, testGasLimit, testDefAcc, testDefAcc)
 	assert.Nil(t, err)
 	t.Logf("registerHash:%v", registerHash)
-	_, err = testVcStatusSdk.ontSdk.WaitForGenerateBlock(30 * time.Second)
+	_, err = testVcStatusSdk.ontSdk.WaitForGenerateBlock(60 * time.Second)
 	assert.Nil(t, err)
 	hash, err := testVcStatusSdk.ontSdk.Native.OntId.RegIDWithPublicKey(testGasPrice, testGasLimit, testDefAcc, holder.ID, testDefAcc)
 	assert.Nil(t, err)
 	t.Logf("hash:%s", hash.ToHexString())
-	_, err = testVcStatusSdk.ontSdk.WaitForGenerateBlock(10*time.Second, 1)
+	_, err = testVcStatusSdk.ontSdk.WaitForGenerateBlock(60*time.Second, 1)
 	assert.Nil(t, err)
 	revokeHash, err := testVcStatusSdk.RevokeVCOnChain(testContractAddr.ToHexString(), "", issuer.ID, holder.ID, testGasPrice, testGasLimit, testDefAcc, testDefAcc)
 	assert.Nil(t, err)

@@ -3,9 +3,10 @@ package vc_with_ontid_go_sdk
 import (
 	"crypto"
 	"encoding/hex"
+
 	"github.com/ontio/ontology-crypto/keypair"
 
-	vc "github.com/ont-id/verifiable-credential-go-sdk"
+	vc "github.com/ont-id/vc-go-sdk"
 	ontsdk "github.com/ontio/ontology-go-sdk"
 )
 

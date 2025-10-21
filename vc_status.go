@@ -5,7 +5,7 @@ import (
 	"encoding/json"
 	"fmt"
 
-	vc "github.com/ont-id/verifiable-credential-go-sdk"
+	vc "github.com/ont-id/vc-go-sdk"
 	"github.com/ontio/ontology-crypto/keypair"
 	ontsdk "github.com/ontio/ontology-go-sdk"
 	"github.com/ontio/ontology/common"
@@ -41,7 +41,7 @@ func (this *VcStatusSdk) GetPublicKeyFromDID(did, keyId string) (*vc.PublicKey, 
 
 // @title RegisterVCOnChain
 // @description Register the VC on the blockchain network described in the VC's credentialStatus field and make the on-chain status active. This function can be only called by the issuer.
-//@param contractAddress string "the ont chain did contract addr"
+// @param contractAddress string "the ont chain did contract addr"
 // @param     vcId	 	 string	    "the identifier of the VC
 // @param     issuerId	 string	    "the identifier of the issuer"
 // @param     holderId	 string	    "the identifier of the holder"
@@ -82,7 +82,7 @@ func (this *VcStatusSdk) RegisterVCOnChain(contractAddress string, vcId, issuerI
 // @title RevokeVCOnChain
 // @description Revoke the VC on the blockchain network described in the VC's credentialStatus field and make the on-chain status revoked. This function can be only called by the issuer or the holder.
 // @description Register the VC on the blockchain network described in the VC's credentialStatus field and make the on-chain status active. This function can be only called by the issuer.
-//@param contractAddress string "the ont chain did contract addr"
+// @param contractAddress string "the ont chain did contract addr"
 // @param     vcId	     string	    "the identifier of the VC
 // @param     issuerId	 string	    "the identifier of the issuer"
 // @param     holderId	 string	    "the identifier of the holder"
@@ -110,7 +110,7 @@ func (this *VcStatusSdk) RevokeVCOnChain(contractAddress string, vcId, issuerId,
 
 // @title CommitVCStatusToChain
 // @description Revoke the VC on the blockchain network described in the VC's credentialStatus field and make the on-chain status revoked.
-//@param contractAddress string "the ont chain did contract addr"
+// @param contractAddress string "the ont chain did contract addr"
 // @param     credential	*VerifiableCredential	    "a verifiable credential to be checked"
 // @return    the VC's on-chain status
 func (this *VcStatusSdk) GetVCStatusOnChain(contractAddress string, credential *vc.VerifiableCredential) (int64, error) {

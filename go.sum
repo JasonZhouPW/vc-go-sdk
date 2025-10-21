@@ -351,6 +351,8 @@ github.com/onsi/gomega v1.4.3/go.mod h1:ex+gbHU/CVuBBDIJjb2X0qEXbFg53c61hWP/1Cpa
 github.com/onsi/gomega v1.7.1/go.mod h1:XdKZgCCFLUoM/7CFJVPcG8C1xQ1AJ0vpAezJrB7JYyY=
 github.com/onsi/gomega v1.10.1 h1:o0+MgICZLuZ7xjH7Vx6zS/zcu93/BEp1VwkIW1mEXCE=
 github.com/onsi/gomega v1.10.1/go.mod h1:iN09h71vgCQne3DLsj+A5owkum+a2tYe+TOCB1ybHNo=
+github.com/ont-id/vc-go-sdk v0.0.0-20220503110929-42ed8d1fa744 h1:S/tkwg4B6W8mZ6lxGlFasvZORt/K5KuOnzJvfPNKHlo=
+github.com/ont-id/vc-go-sdk v0.0.0-20220503110929-42ed8d1fa744/go.mod h1:5Dmd2C1A6zLhx2Qe8pIh3qGijQG58pltBEahm9Ivf9g=
 github.com/ontio/go-bip32 v0.0.0-20190520025953-d3cea6894a2b h1:UQDN12BzdWhXQL0t2QcRixHqAIG+JKNvQ20DhrIODtU=
 github.com/ontio/go-bip32 v0.0.0-20190520025953-d3cea6894a2b/go.mod h1:J0eVc7BEMmVVXbGv9PHoxjRSEwOwLr0qfzPk8Rdl5iw=
 github.com/ontio/ontology v1.14.0-beta.0.20210818114002-fedaf66010a7 h1:VPUc/qpBP38ZSFMdEF4L5F4KjtqNzsT5tuEEmBkoEq4=

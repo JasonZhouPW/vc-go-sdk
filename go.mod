@@ -10,7 +10,7 @@ require (
 
 require (
 	github.com/cmars/basen v0.0.0-20150613233007-fe3947df716e // indirect
-	github.com/ont-id/verifiable-credential-go-sdk v0.0.0-20220311081452-ca797cb1674d
+	github.com/ont-id/vc-go-sdk v0.0.0-20220503110929-42ed8d1fa744
 	github.com/stretchr/testify v1.6.1
 	launchpad.net/gocheck v0.0.0-20140225173054-000000000087 // indirect
 )
@@ -59,4 +59,3 @@ require (
 	gopkg.in/yaml.v3 v3.0.0-20200313102051-9f266ea9e77c // indirect
 )
 
-replace github.com/ont-id/verifiable-credential-go-sdk => ../verifiable-credential-go-sdk

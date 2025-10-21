@@ -26,7 +26,7 @@ jobs:
       run: |
         git config --global url."https://${{ secrets.DIUCICD_TOKEN }}:x-oauth-basic@github.com/ont-id".insteadOf "https://github.com/ont-id"
         # test
-        GOPRIVATE=github.com/ont-id/verifiable-credential-go-sdk go get -v github.com/ont-id/verifiable-credential-go-sdk
+        GOPRIVATE=github.com/ont-id/vc-go-sdk go get -v github.com/ont-id/vc-go-sdk
         # test
         date
 
